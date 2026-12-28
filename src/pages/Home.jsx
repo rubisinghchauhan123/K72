@@ -3,8 +3,8 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 
 import Video from "../components/home/Video";
-import HomeHeroText from "../components/home/HomeHeroText";
-import HomeBottomText from "../components/home/HomeBottomText";
+import HomeHeroText from "../components/Home/HomeHeroText";
+import HomeBottomText from "../components/Home/HomeBottomText";
 
 const Home = () => {
   const homeRef = useRef(null);

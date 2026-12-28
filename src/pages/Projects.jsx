@@ -1,6 +1,6 @@
 import React, { useRef } from "react";
 import { useGSAP } from "@gsap/react";
-import ProjectCard from "../components/projects/ProjectCard";
+import ProjectCard from "../components/Projects/ProjectCard";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 

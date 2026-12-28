@@ -2,9 +2,9 @@ import React, { useRef } from "react";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 
-import Video from "../components/home/Video";
-import HomeHeroText from "../components/Home/HomeHeroText";
+import Video from "../components/Home/Video";
 import HomeBottomText from "../components/Home/HomeBottomText";
+import HomeHeroText from "../components/Home/HomeHeroText";
 
 const Home = () => {
   const homeRef = useRef(null);
